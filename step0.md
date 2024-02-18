@@ -13,4 +13,12 @@
 ## 本書の想定する開発環境
 > macOSはLinuxとアセンブリのソースレベルでかなり互換性がありますが、完全互換ではありません（具体的には「スタティックリンク」という機能がサポートされていません）。
 
-ここらへん全然調べられてないな．調べるか．
+ここらへん全然調べられてないな．調べるか．  
+https://forums.developer.apple.com/forums/thread/706419  
+[https://stackoverflow.com/questions/844819/how-to-static-link-on-os-x](https://stackoverflow.com/questions/844819/how-to-static-link-on-os-x)  
+うーん色々調べてみると macOS では static link を公式にはサポートしていないらしい[^1]．mac なんて使ってことなかったから知らんかった．  
+こうなると気になるのが理由だが……  
+全てのプログラムがカーネルにアクセスするために libSystem というフレームワークをリンクする必要があってそのレイヤでバイナリの
+互換性を確保しているっぽいな．  
+うーんでもそれってコンパイラにスタティック・リンクのオプションを用意しない理由にはならない気がするけどもう眠いから寝て明日考える．
+[^1]: https://forums.developer.apple.com/forums/thread/706419

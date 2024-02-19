@@ -63,7 +63,7 @@ apple は `static library` の方は公式にサポートしているそう．
 [HCCC](https://github.com/Alignof/Human_C_Compiler_Contest) での経験が生きてきますね．  
 
 Itanium（アイテニアム）や IA-64，Yamhill の話だけ調べ直した．  
-https://www.itmedia.co.jp/news/articles/2206/22/news044_3.html
+https://www.itmedia.co.jp/news/articles/2206/22/news044_3.html  
 天下の Intel 様が32 bit アーキテクチャから 64 bit アーキテクチャへの移行という大舞台でこれだけ大コケしたのだから，
 皆さんさぞ大変だったんでしょうねという感じだが，ライバルの AMD が居なかったどうなってたんだこれ．AMD が居たからこうなったってわけではなさそうだし．  
 サーバ向けは2004年くらいに64 bitアーキテクチャへの移行があってコンシューマ向けは2009年の Win7 あたりかららしい．割と最近．

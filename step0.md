@@ -38,8 +38,9 @@ Apple does not support statically linked binaries on Mac OS X.
 > If your project absolutely must create a statically linked binary, you can get the Csu (C startup) module from [Darwin](http://www.opensource.apple.com/) and try building crt0.o for yourself. Obviously, we won't support such an endeavor.
 
 これは良さそう．  
-`static library`: 最終的にシステムライブラリやフレームワークと動的リンクされるバイナリにリンクできるライブラリ．  
-`statically linked library`: システムライブラリやフレームワークをインポートしないでカーネルに直接システムコールをするバイナリ．  
+- `static library`: 最終的にシステムライブラリやフレームワークと動的リンクされるバイナリにリンクできるライブラリ．  
+- `statically linked library`: システムライブラリやフレームワークをインポートしないでカーネルに直接システムコールをするバイナリ．  
+
 apple は `static library` の方は公式にサポートしているそう．
 「システムコールレベルの互換性を維持するために，カーネルに触れる部分のシステムライブラリを公式がメンテしていてそれとバイナリをリンクすることで常に動くものが作られているから」というのが`statically linked library`を公式がサポートしていない理由かな．  
 確かにこのモデルだと静的リンクしたバイナリの動作は保証しかねるな．  
@@ -47,4 +48,12 @@ apple は `static library` の方は公式にサポートしているそう．
 
 > [!NOTE]
 > **動的リンクと動的ロードの違い**
+あんまり上とは関係ないけど忘れていたのでもう一度調べ直す．  
+- `動的リンク`→ プログラムを起動させるときに（OS が）ライブラリを見つけて結合する方法．  
+- `動的ロード`→ プログラムが起動したあとライブラリを使いたいタイミングで（アプリケーションが）オブジェクトファイルを `dlopen` でメモリにロードする．  
 
+動的リンクはプログラムの実行開始直後に行われるが，動的ロードはアプリケーションが任意のタイミングで行う．
+
+-Ref-
+https://t-keita.hatenadiary.jp/entry/2022/05/17/010803  
+https://aimek-developer.blogspot.com/2019/03/2.html  
